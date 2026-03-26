@@ -21,9 +21,9 @@ h1, h2, h3, h4 {
     text-align: center;
 }
 
-.intro img {
-    max-width: 100px;
-    height: auto;
+.profile-picture {
+    width: 150px;
+    max-width: 100%;
 }
 
 .motto {
@@ -57,10 +57,8 @@ h1, h2, h3, h4 {
 .project-image {
     justify-self: center;
     padding: 4%;
+    width: 300px;
     max-width: 100%;
-    max-height: 250px;
-    width: auto;
-    height: auto;
 }
 
 .links-and-contact {
@@ -102,8 +100,38 @@ form input[type="submit"] {
     text-align: center;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
+    .about-grid {
+        grid-template-columns: 100%;
+    }
+
+    .projects-grid {
+        grid-template-columns: 100%;
+    }
+
+    .links-and-contact {
+        grid-template-columns: 100%;
+    }
+
     .project-image {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    iframe {
         width: 100%;
+        height: 300px;
+    }
+
+    form,
+    form input[type="submit"],
+    form input,
+    textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .container {
+        padding: 0 12px;
     }
 }
